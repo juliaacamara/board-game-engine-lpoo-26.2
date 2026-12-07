@@ -1,0 +1,40 @@
+{
+  "game": "Breakthrough",
+  "board": {
+    "rows": 6,
+    "columns": 6
+  },
+  "players": {
+    "count": 2,
+    "symbols": ["B", "P"],
+    "directions": [-1, 1]
+  },
+  "pieces": {
+    "P": {
+      "name": "Soldado",
+      "movement": "FORWARD_OR_DIAGONAL",
+      "displayCode": false
+    }
+  },
+  "initialBoard": [
+    ["2P", "2P", "2P", "2P", "2P", "2P"],
+    ["2P", "2P", "2P", "2P", "2P", "2P"],
+    [".",  ".",  ".",  ".",  ".",  "."],
+    [".",  ".",  ".",  ".",  ".",  "."],
+    ["1P", "1P", "1P", "1P", "1P", "1P"],
+    ["1P", "1P", "1P", "1P", "1P", "1P"]
+  ],
+  "rules": {
+    "mode": "MOVEMENT",
+    "capture": "REPLACE",
+    "winIfOpponentBlocked": true,
+    "winConditions": [
+      {
+        "type": "REACH_POSITION"
+      },
+      {
+        "type": "ELIMINATION"
+      }
+    ]
+  }
+}

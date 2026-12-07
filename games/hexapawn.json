@@ -1,0 +1,38 @@
+{
+  "game": "Hexapawn",
+  "board": {
+    "rows": 3,
+    "columns": 3
+  },
+  "players": {
+    "count": 2,
+    "symbols": ["B", "P"],
+    "directions": [-1, 1]
+  },
+  "pieces": {
+    "P": {
+      "name": "Peão",
+      "movement": "PAWN",
+      "allowDoubleFirstStep": false,
+      "displayCode": false
+    }
+  },
+  "initialBoard": [
+    ["2P", "2P", "2P"],
+    [".",  ".",  "."],
+    ["1P", "1P", "1P"]
+  ],
+  "rules": {
+    "mode": "MOVEMENT",
+    "capture": "REPLACE",
+    "winIfOpponentBlocked": true,
+    "winConditions": [
+      {
+        "type": "REACH_POSITION"
+      },
+      {
+        "type": "ELIMINATION"
+      }
+    ]
+  }
+}
