@@ -1,24 +1,40 @@
 package rules;
 
+import java.util.List;
 import model.Board;
 import model.Player;
 import model.Position;
 
 /**
- * Contrato para verificação de condições de vitória.
+ * Contrato polimórfico para verificação de condições de vitória.
  */
 public interface WinCondition {
 
     /**
-     * Verifica se o jogador atual atingiu a condição de vitória (winCondition) após
-     * a jogada.
-     *
-     * @param board              O tabuleiro atual
-     * @param lastPlacedPosition A última posição onde uma peça foi colocada
-     * @param currentPlayer      O jogador que realizou a jogada
-     * @return true se o jogador venceu a partida, false caso contrário
+     * Verifica se o jogador atual atingiu a condição de vitória (winCondition) após a jogada.
      */
     boolean winCondition(Board board, Position lastPlacedPosition, Player currentPlayer);
+
+    /**
+     * Sobrecarga que recebe a lista completa de jogadores (para condições que avaliam adversários, como eliminação).
+     */
+    default boolean winCondition(Board board, Position lastPlacedPosition, Player currentPlayer, List<Player> allPlayers) {
+        return winCondition(board, lastPlacedPosition, currentPlayer);
+    }
+
+    /**
+     * Indica se esta condição deve ser avaliada apenas ao término da partida (ex.: maior número de peças).
+     */
+    default boolean evaluatesOnGameEndOnly() {
+        return false;
+    }
+
+    /**
+     * Determina o vencedor ao fim do jogo para condições baseadas em contagem final (retorna null em caso de empate).
+     */
+    default Player determineWinner(Board board, List<Player> allPlayers) {
+        return null;
+    }
 
     /**
      * Retorna uma descrição legível da condição de vitória.
