@@ -1,0 +1,45 @@
+{
+  "game": "Damas",
+  "board": {
+    "rows": 8,
+    "columns": 8
+  },
+  "players": {
+    "count": 2,
+    "symbols": ["B", "P"],
+    "directions": [-1, 1]
+  },
+  "pieces": {
+    "C": {
+      "name": "Pedra",
+      "movement": "DIAGONAL_FORWARD",
+      "promoteTo": "D",
+      "displayCode": false
+    },
+    "D": {
+      "name": "Dama",
+      "movement": "DIAGONAL",
+      "displayCode": true
+    }
+  },
+  "initialBoard": [
+    [".",  "2C", ".",  "2C", ".",  "2C", ".",  "2C"],
+    ["2C", ".",  "2C", ".",  "2C", ".",  "2C", "."],
+    [".",  "2C", ".",  "2C", ".",  "2C", ".",  "2C"],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    ["1C", ".",  "1C", ".",  "1C", ".",  "1C", "."],
+    [".",  "1C", ".",  "1C", ".",  "1C", ".",  "1C"],
+    ["1C", ".",  "1C", ".",  "1C", ".",  "1C", "."]
+  ],
+  "rules": {
+    "mode": "MOVEMENT",
+    "capture": "JUMP",
+    "winIfOpponentBlocked": true,
+    "winConditions": [
+      {
+        "type": "ELIMINATION"
+      }
+    ]
+  }
+}
