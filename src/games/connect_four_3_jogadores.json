@@ -1,0 +1,18 @@
+{
+  "game": "Connect Four (3 Jogadores)",
+  "board": {
+    "rows": 7,
+    "columns": 8
+  },
+  "players": {
+    "count": 3,
+    "symbols": ["V", "A", "B"]
+  },
+  "rules": {
+    "placement": "GRAVITY",
+    "winCondition": {
+      "type": "ALIGNMENT",
+      "quantity": 4
+    }
+  }
+}
