@@ -1,0 +1,62 @@
+{
+  "game": "Xadrez Clássico",
+  "board": {
+    "rows": 8,
+    "columns": 8
+  },
+  "players": {
+    "count": 2,
+    "symbols": ["1", "2"],
+    "directions": [-1, 1]
+  },
+  "pieces": {
+    "K": {
+      "name": "Rei",
+      "movement": "OMNIDIRECTIONAL",
+      "maxDistance": 1,
+      "target": true
+    },
+    "Q": {
+      "name": "Rainha",
+      "movement": "OMNIDIRECTIONAL"
+    },
+    "R": {
+      "name": "Torre",
+      "movement": "ORTHOGONAL"
+    },
+    "B": {
+      "name": "Bispo",
+      "movement": "DIAGONAL"
+    },
+    "N": {
+      "name": "Cavalo",
+      "movement": "KNIGHT"
+    },
+    "P": {
+      "name": "Peão",
+      "movement": "PAWN",
+      "allowDoubleFirstStep": true,
+      "promoteTo": "Q"
+    }
+  },
+  "initialBoard": [
+    ["2R", "2N", "2B", "2Q", "2K", "2B", "2N", "2R"],
+    ["2P", "2P", "2P", "2P", "2P", "2P", "2P", "2P"],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    [".",  ".",  ".",  ".",  ".",  ".",  ".",  "."],
+    ["1P", "1P", "1P", "1P", "1P", "1P", "1P", "1P"],
+    ["1R", "1N", "1B", "1Q", "1K", "1B", "1N", "1R"]
+  ],
+  "rules": {
+    "mode": "MOVEMENT",
+    "capture": "REPLACE",
+    "winConditions": [
+      {
+        "type": "CAPTURE_TARGET",
+        "target": "K"
+      }
+    ]
+  }
+}
