@@ -6,3 +6,5 @@ target/
 *.iml
 .vscode/
 *.pdf
+docs/class_diagram_checkpoint3.md
+docs/DOCUMENTACAO_PROJETO.md

@@ -77,9 +77,7 @@ board-game-engine-lpoo-26.2/
 └── docs/
     ├── class_diagram_checkpoint1.drawio.svg
     ├── class_diagram_checkpoint2.svg
-    ├── class_diagram_checkpoint3.md         # Diagrama de classes final (Mermaid)
-    ├── class_diagram_checkpoint3.svg        # Diagrama de classes final (SVG)
-    └── DOCUMENTACAO_PROJETO.md              # Documentação técnica detalhada de classes e métodos
+    ├── class_diagram_checkpoint3.svg
 ```
 
 ---
@@ -137,4 +135,3 @@ board-game-engine-lpoo-26.2/
 - **Interfaces e Polimorfismo:** `TurnAction`, `PlacementRule`, `MovementRule`, `CaptureRule` e `WinCondition`.
 - **Composição e Coleções:** `Game` composto por `Board`, `TurnManager`, `TurnAction`, `List<WinCondition>` e `ConsoleRenderer`; `GameLoader` usando registros em `Map`.
 
-Consulte o diagrama completo do Checkpoint 3 em [`docs/class_diagram_checkpoint3.md`](docs/class_diagram_checkpoint3.md) ([SVG](docs/class_diagram_checkpoint3.svg)) e a documentação técnica em [`docs/DOCUMENTACAO_PROJETO.md`](docs/DOCUMENTACAO_PROJETO.md).
